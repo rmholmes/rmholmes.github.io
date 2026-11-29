@@ -15,8 +15,6 @@ Please see below for a publication list, including journal articles, theses, med
 
 * Wang, Y. and others: Monthly Sea Level Forecasts from an Optimized Multimodel Ensemble. Submitted to **Bulletin of the American Meteorological Society**.
 
-* Holmes, R.; Greenslade, D.; Colberg, F.; Richet, O. and Cabral, I.: Uplifting the Bureau's National Storm Surge System: Case study verification and improved post-processing. **Bureau Research Report**. In review.
-
 * Schmaltz, T.; Sen Gupta, A.; England, M.; *Holmes, R.* and Malan, N.: [The drivers of summertime Weddell Sea marine heatwaves](https://essopenarchive.org/doi/abs/10.22541/essoar.15012714/v1). Submitted to **Geophysical Research Letters**.
 
 * McDougall, T.; *Holmes, R.* and Gunn, K.: [Ocean models need to parameterise the detrainment from bottom water plumes](https://doi.org/10.5194/egusphere-2026-6924). Submitted to **Ocean Science Letters**.
@@ -30,6 +28,8 @@ Please see below for a publication list, including journal articles, theses, med
 * *Holmes, R.* and Malan, N.: [Accurately diagnosing mixed layer tracer budgets and marine heatwave drivers in ocean models](https://doi.org/10.22541/essoar.15005159/v1). Submitted to the **Journal of Advances in Modeling Earth Systems**.
 
 ### 2026
+
+* [56] *Holmes, R.*; Greenslade, D.; Colberg, F.; Richet, O. and Cabral, I. (2026): [Uplifting the Bureau's National Storm Surge System: Case study verification and improved post-processing](https://www.bom.gov.au/government-and-industry/research-and-development/research-publications). **Bureau Research Report**.
 
 * [55] Danabasoglu, G. and others: [Simulated and Observed Transport Estimates Across the Overturning in the Subpolar North Atlantic Program (OSNAP) Section](https://doi.org/10.5194/gmd-19-5071-2026). **Geoscientific Model Development**.
 
