@@ -2,8 +2,10 @@ name: Update BOM Forecast
 
 on:
   schedule:
-    # Run 30 mins after BOM forecast updates (17:00, 23:00, 05:00, 11:00 UTC)
-    - cron: '30 5,11,17,23 * * *'
+    # Every 2 hours at an off-peak minute (01:37, 03:37, ... 23:37 UTC). GitHub
+    # often delays or drops scheduled runs, so extra runs help limit the gaps.
+    # Includes a run 37 mins after each BOM forecast update (05, 11, 17, 23 UTC).
+    - cron: '37 1-23/2 * * *'
   workflow_dispatch:
 
 permissions:
