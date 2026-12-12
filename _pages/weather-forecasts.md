@@ -49,7 +49,7 @@ These are detailed 3-hourly forecasts for popular climbing locations in NSW, scr
 
 ### Update schedule
 
-Updates are scheduled every 2 hours (at 37 minutes past each odd hour, UTC), including shortly after each BOM forecast issue time. The scheduler (GitHub Actions) often delays or skips runs, so actual update times vary; check the "Last updated" time at the top of the page.
+Updates run every 3 hours between about 7:40am and 10:40pm Sydney time, including shortly after the BOM forecast issue times. Runs are triggered externally, but can still occasionally be delayed; check the "Last updated" time at the top of the page.
 
 Note that the underlying BOM forecast data is only updated 4 times a day. Updates in between mainly refresh the recent observations. The "Last updated" time shows when the plots were generated, not when BOM issued the forecast.
 

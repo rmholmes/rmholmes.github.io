@@ -1,11 +1,9 @@
 name: Update BOM Forecast
 
 on:
-  schedule:
-    # Every 2 hours at an off-peak minute (01:37, 03:37, ... 23:37 UTC). GitHub
-    # often delays or drops scheduled runs, so extra runs help limit the gaps.
-    # Includes a run 37 mins after each BOM forecast update (05, 11, 17, 23 UTC).
-    - cron: '37 1-23/2 * * *'
+  # Triggered externally (cron-job.org calls the workflow_dispatch API every
+  # 3 hours, 07:40-22:40 Sydney time), because GitHub's own `schedule` trigger
+  # was dropping most runs.
   workflow_dispatch:
 
 permissions:

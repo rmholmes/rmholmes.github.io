@@ -26,6 +26,14 @@ fetch(FORECAST_DATA_BASE + '/files/forecast_metadata.json?t=' + new Date().getTi
           }).split(' ').pop();
           
           el.textContent = formatted + ' ' + tzName;
+
+          // Flag stale data (not updated in more than 24 hours)
+          const ageHours = (Date.now() - d.getTime()) / 3600000;
+          if (ageHours > 24) {
+            el.textContent += ' (over 24 hours ago - forecast may be out of date)';
+            el.style.color = 'red';
+            el.style.fontWeight = 'bold';
+          }
         }
       }
     }
