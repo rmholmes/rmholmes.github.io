@@ -23,8 +23,32 @@ GitHub's own `schedule:` trigger was dropping most runs (2-3 a day instead of 12
 - URL: `POST https://api.github.com/repos/rmholmes/rmholmes.github.io/actions/workflows/update-bom-forecast.yml/dispatches`
 - Body: `{"ref":"master"}`
 - Headers: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`, `User-Agent: forecast-trigger`
-- Schedule (timezone Australia/Sydney): minute 40, hours 7, 10, 13, 16, 19, 22. That is every 3 hours, and the 10:40, 16:40 and 22:40 runs follow BOM forecast issues (about 4am, 10am, 4pm and 10pm Sydney in summer).
 - Success is HTTP 204.
+
+### Schedule
+
+The Bureau issues its routine public forecasts 4 times a day, at the same fixed instant nationwide: 05:00, 11:00, 17:00 and 23:00 UTC. Source: [Weather forecast update times align nationwide](https://www.bom.gov.au/news-and-media/weather-forecast-update-times-align-nationwide) (BOM, 8 Oct 2025), cross-checked against the "Issue and Update times" on the [About MetEye](https://www.bom.gov.au/australia/meteye/about/forecast-weather.shtml) page, which gives the same 4 UTC hours for the underlying forecast database.
+
+To follow those times without having to adjust for AEDT/AEST, the cron-job.org job's timezone is set to **UTC** (not Australia/Sydney):
+
+- Schedule (timezone UTC): minute 30, hours 1, 3, 5, 7, 9, 11, 17, 23 — i.e. `30 1,3,5,7,9,11,17,23 * * *`.
+- Hours 5, 11, 17, 23 are 30 minutes after each of the Bureau's 4 official issue times.
+- Hours 1, 3, 7, 9 are extra runs spaced 2 hours apart around the 05:30 and 11:30 runs, added to refresh the observations plot throughout the Sydney afternoon/evening.
+
+In Sydney local time, that works out to:
+
+| UTC run | Sydney (AEDT, UTC+11, summer) | Sydney (AEST, UTC+10, winter) | Type |
+|---|---|---|---|
+| 01:30 | 12:30pm | 11:30am | extra (afternoon) |
+| 03:30 | 2:30pm | 1:30pm | extra (afternoon) |
+| 05:30 | 4:30pm | 3:30pm | official issue + 30 min |
+| 07:30 | 6:30pm | 5:30pm | extra (afternoon) |
+| 09:30 | 8:30pm | 7:30pm | extra (afternoon) |
+| 11:30 | 10:30pm | 9:30pm | official issue + 30 min |
+| 17:30 | 4:30am (next day) | 3:30am (next day) | official issue + 30 min |
+| 23:30 | 10:30am (next day) | 9:30am (next day) | official issue + 30 min |
+
+This gives runs every 2 hours from about midday to 10:30pm Sydney time, plus the 2 official overnight/morning runs, with a single fixed UTC schedule that never needs changing for daylight saving. The only trade-off is that the "afternoon" window itself shifts about an hour earlier in winter (since UTC is fixed but Sydney's local afternoon is not), but it stays within the midday-to-10pm range either way.
 
 ### The token expires
 
