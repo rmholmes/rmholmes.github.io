@@ -13,6 +13,8 @@ Please see below for a publication list, including journal articles, theses, med
 
 ### Articles submitted for publication
 
+* Constantinou, N. and others.: COSIMA Cookbook: A Community-Driven Resource for Ocean and Sea-Ice Modelling Science. Submitted to **Bulletin of the American Meteorological Society**.
+
 * Wang, Y. and others: Monthly Sea Level Forecasts from an Optimized Multimodel Ensemble. Submitted to **Bulletin of the American Meteorological Society**.
 
 * Schmaltz, T.; Sen Gupta, A.; England, M.; *Holmes, R.* and Malan, N.: [The drivers of summertime Weddell Sea marine heatwaves](https://essopenarchive.org/doi/abs/10.22541/essoar.15012714/v1). Submitted to **Geophysical Research Letters**.
