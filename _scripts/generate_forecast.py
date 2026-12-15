@@ -97,7 +97,7 @@ def generate_forecast_plot(location='katoomba', location_name='Katoomba', output
     
     df_temp_dew = df_valid.dropna(subset=['Dew_Point_C'])
     line1 = ax1.plot(df_temp_dew['DateTime'], df_temp_dew['Temperature_C'],
-                     color='tab:red', marker='o', linewidth=2, label='Air temperature', markersize=5)
+                     color='tab:red', marker='o', linewidth=2, label='Air temp.', markersize=5)
     line2 = ax1.plot(df_temp_dew['DateTime'], df_temp_dew['Dew_Point_C'],
                      color='tab:blue', marker='s', linewidth=2, label='Dew point', markersize=5, alpha=0.8)
     if not observations.empty:
@@ -111,7 +111,7 @@ def generate_forecast_plot(location='katoomba', location_name='Katoomba', output
                  markersize=2.5, alpha=0.8)
     ax1.grid(True, alpha=0.3)
     
-    ax1.legend(handles=line1 + line2, loc='lower right', fontsize='small')
+    ax1.legend(handles=line1 + line2, loc='upper right', fontsize='small')
     
     # Plot 2: Wind Speed and Direction
     ax2 = axes[1]
