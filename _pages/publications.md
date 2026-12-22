@@ -13,6 +13,8 @@ Please see below for a publication list, including journal articles, theses, med
 
 ### Articles submitted for publication
 
+* Holbrook, N., Capotondi, A., *Holmes, R.*, Oliver, E., Wang, Y. and Zhao, Z.: Chapter 5 Processes, Drivers and Predictability of Surface Marine Heatwaves, submitted to **AGU Books**.
+
 * Constantinou, N. and others.: COSIMA Cookbook: A Community-Driven Resource for Ocean and Sea-Ice Modelling Science. Submitted to **Bulletin of the American Meteorological Society**.
 
 * Wang, Y. and others: Monthly Sea Level Forecasts from an Optimized Multimodel Ensemble. Submitted to **Bulletin of the American Meteorological Society**.
