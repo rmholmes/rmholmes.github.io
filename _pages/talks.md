@@ -9,6 +9,10 @@ urlcolor: blue
 
 ### 2026
 
+* Global seasonal outlooks for high tide flooding, **AGU Fall Meeting**, Invited poster presentation. December 2026.
+
+* [Accurately diagnosing mixed layer temperature budgets and marine heatwave drivers in ocean models](https://github.com/rmholmes/access-om2-sst-budget/blob/main/Docs/Holmes_Malan_2026_AGU_Fall_Meeting_Poster_Accurately_Diagnosing_Mixed_Layer_Tracer_Budgets.pdf), **AGU Fall Meeting**, poster presentation. December 2026.
+
 * Accurately diagnosing mixed layer temperature budgets and marine heatwave drivers in ocean models, **Australian marine heatwave science community**, 1-hour seminar. July 2026.
 
 * Diagnosing tracer budgets in ocean models for marine heatwave and water mass transformation studies: **ARC Centre of Excellence for Weather of the 21st century, circulation research theme**, 1-hour seminar. July 2026.
